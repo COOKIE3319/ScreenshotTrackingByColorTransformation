@@ -1,0 +1,2 @@
+# ScreenshotTrackingByColorTransformation
+一种基于对网页内容进行色彩变换控制的追踪截图方法
